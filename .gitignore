@@ -1,0 +1,14 @@
+# Compilados
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+.pio/
+
+# Material das disciplinas (nao e meu para publicar)
+*.pdf
+
+# Senhas e configuracoes locais
+.env
+secrets.h
