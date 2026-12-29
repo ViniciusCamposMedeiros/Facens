@@ -12,3 +12,9 @@
 # Senhas e configuracoes locais
 .env
 secrets.h
+
+# Midias de terceiros
+*.mp4
+*.mp3
+*.ogg
+*.weba
